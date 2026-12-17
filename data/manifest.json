@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-16T23:57:12+00:00",
+  "last_updated": "2026-12-17T21:58:51+00:00",
   "episodes": {
     "1": {
       "episode_id": 1,
@@ -5180,7 +5180,7 @@
       "match_confidence": null,
       "annotation_count": null,
       "error": "process: No GitHub transcript for episode 370 (404 at https://raw.githubusercontent.com/thechangelog/transcripts/master/practicalai/practical-ai-370.md) — the Changelog usually publishes transcripts a few days after the episode",
-      "retry_after": "2026-12-17T07:38:20.022933Z"
+      "retry_after": "2026-12-20T21:58:51.647872Z"
     },
     "371": {
       "episode_id": 371,
@@ -5194,7 +5194,7 @@
       "match_confidence": null,
       "annotation_count": null,
       "error": "process: No GitHub transcript for episode 371 (404 at https://raw.githubusercontent.com/thechangelog/transcripts/master/practicalai/practical-ai-371.md) — the Changelog usually publishes transcripts a few days after the episode",
-      "retry_after": "2026-12-17T07:38:17.988264Z"
+      "retry_after": "2026-12-20T21:58:48.970335Z"
     },
     "372": {
       "episode_id": 372,
@@ -5208,7 +5208,7 @@
       "match_confidence": null,
       "annotation_count": null,
       "error": "process: No GitHub transcript for episode 372 (404 at https://raw.githubusercontent.com/thechangelog/transcripts/master/practicalai/practical-ai-372.md) — the Changelog usually publishes transcripts a few days after the episode",
-      "retry_after": "2026-12-17T07:38:15.948807Z"
+      "retry_after": "2026-12-20T21:58:46.372538Z"
     },
     "373": {
       "episode_id": 373,
@@ -5362,7 +5362,7 @@
       "match_confidence": null,
       "annotation_count": null,
       "error": "process: No GitHub transcript for episode 383 (404 at https://raw.githubusercontent.com/thechangelog/transcripts/master/practicalai/practical-ai-383.md) — the Changelog usually publishes transcripts a few days after the episode",
-      "retry_after": "2026-12-17T07:38:13.889707Z"
+      "retry_after": "2026-12-20T21:58:43.744263Z"
     },
     "384": {
       "episode_id": 384,
@@ -5377,6 +5377,20 @@
       "annotation_count": null,
       "error": "process: No GitHub transcript for episode 384 (404 at https://raw.githubusercontent.com/thechangelog/transcripts/master/practicalai/practical-ai-384.md) — the Changelog usually publishes transcripts a few days after the episode",
       "retry_after": "2026-12-18T13:50:04.272614Z"
+    },
+    "385": {
+      "episode_id": 385,
+      "title": "An AI Agent Walks Into a Bank…",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "audio_url": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/687949d4/fee7ab4b.mp3",
+      "status": "failed",
+      "json_path": null,
+      "processed_at": null,
+      "tagged_at": null,
+      "match_confidence": null,
+      "annotation_count": null,
+      "error": "process: No GitHub transcript for episode 385 (404 at https://raw.githubusercontent.com/thechangelog/transcripts/master/practicalai/practical-ai-385.md) — the Changelog usually publishes transcripts a few days after the episode",
+      "retry_after": "2026-12-20T21:58:41.155677Z"
     }
   }
 }

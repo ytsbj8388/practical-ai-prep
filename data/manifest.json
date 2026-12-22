@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-22T00:21:24+00:00",
+  "last_updated": "2026-12-22T22:56:06+00:00",
   "episodes": {
     "1": {
       "episode_id": 1,
@@ -5264,7 +5264,7 @@
       "match_confidence": null,
       "annotation_count": null,
       "error": "process: No GitHub transcript for episode 376 (404 at https://raw.githubusercontent.com/thechangelog/transcripts/master/practicalai/practical-ai-376.md) — the Changelog usually publishes transcripts a few days after the episode",
-      "retry_after": "2026-12-22T21:08:05.646594Z"
+      "retry_after": "2026-12-25T22:56:06.416034Z"
     },
     "377": {
       "episode_id": 377,
@@ -5278,7 +5278,7 @@
       "match_confidence": null,
       "annotation_count": null,
       "error": "process: No GitHub transcript for episode 377 (404 at https://raw.githubusercontent.com/thechangelog/transcripts/master/practicalai/practical-ai-377.md) — the Changelog usually publishes transcripts a few days after the episode",
-      "retry_after": "2026-12-22T21:08:03.747045Z"
+      "retry_after": "2026-12-25T22:56:04.469174Z"
     },
     "378": {
       "episode_id": 378,
@@ -5292,7 +5292,7 @@
       "match_confidence": null,
       "annotation_count": null,
       "error": "process: No GitHub transcript for episode 378 (404 at https://raw.githubusercontent.com/thechangelog/transcripts/master/practicalai/practical-ai-378.md) — the Changelog usually publishes transcripts a few days after the episode",
-      "retry_after": "2026-12-22T21:08:01.866423Z"
+      "retry_after": "2026-12-25T22:56:02.586739Z"
     },
     "379": {
       "episode_id": 379,
@@ -5306,7 +5306,7 @@
       "match_confidence": null,
       "annotation_count": null,
       "error": "process: No GitHub transcript for episode 379 (404 at https://raw.githubusercontent.com/thechangelog/transcripts/master/practicalai/practical-ai-379.md) — the Changelog usually publishes transcripts a few days after the episode",
-      "retry_after": "2026-12-21T21:49:55.417743Z"
+      "retry_after": "2026-12-25T22:56:00.710499Z"
     },
     "380": {
       "episode_id": 380,
@@ -5320,7 +5320,7 @@
       "match_confidence": null,
       "annotation_count": null,
       "error": "process: No GitHub transcript for episode 380 (404 at https://raw.githubusercontent.com/thechangelog/transcripts/master/practicalai/practical-ai-380.md) — the Changelog usually publishes transcripts a few days after the episode",
-      "retry_after": "2026-12-21T21:49:52.226723Z"
+      "retry_after": "2026-12-25T22:55:58.812550Z"
     },
     "381": {
       "episode_id": 381,
